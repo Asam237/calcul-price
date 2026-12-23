@@ -5,20 +5,20 @@ export const defaultPriceConfig: PriceConfig[] = [
   {
     id: "can_less_5",
     label: "Less than 5 years",
-    price: 64770,
+    price: 65830,
     category: "can_imm",
   },
-  { id: "can_5_10", label: "5 to 10 years", price: 64770, category: "can_imm" },
+  { id: "can_5_10", label: "5 to 10 years", price: 65830, category: "can_imm" },
   {
     id: "can_11_14",
     label: "11 to 14 years",
-    price: 91270,
+    price: 92760,
     category: "can_imm",
   },
   {
     id: "can_15_plus",
     label: "15 years and above",
-    price: 116590,
+    price: 118490,
     category: "can_imm",
   },
 
@@ -26,13 +26,13 @@ export const defaultPriceConfig: PriceConfig[] = [
   {
     id: "uk_less_11",
     label: "Less than 11 years",
-    price: 38275,
+    price: 38900,
     category: "uk_tb",
   },
   {
     id: "uk_11_plus",
     label: "11 years and above",
-    price: 64770,
+    price: 65830,
     category: "uk_tb",
   },
 
